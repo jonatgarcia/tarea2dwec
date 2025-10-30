@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Login - Juego</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card login-wrap">
+      <div class="topbar"><h1>Acceso</h1><div class="small">UD - Juego</div></div>
+      <form id="loginForm">
+  <label for="usuario">Usuario</label>
+  <input id="usuario" type="text" required>
+  <label for="contrasena">Contraseña (alfanumérica)</label>
+  <input id="contrasena" type="password" required>
+        <div style="margin-top:12px" class="row">
+          <button type="submit">Iniciar sesión</button>
+          <button type="button" id="cargarUsuarios" class="secondary">Cargar usuarios de prueba</button>
+        </div>
+        <div id="mensaje" class="msg" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+<script type="module" src="js/login.js"></script>
+</body>
+</html>

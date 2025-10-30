@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Juego - Clic Rápido</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/juego.css">
+</head>
+<body>
+  <div class="container">
+    <section id="gameSection">
+      <div class="topbar">
+        <h1>Área de Juego</h1>
+        <div class="row">
+          <div class="small">Usuario: <span id="uLabel"></span></div>
+            <button id="exitBtn" class="secondary">Salir</button>
+            <button id="logoutBtn" class="secondary">Cerrar sesión</button>
+        </div>
+      </div>
+
+      <div id="juegoArea" class="card">
+        <div id="gridContainer" class="grid"></div>
+      </div>
+
+      <div class="info-row">
+        <div>Puntuación: <strong id="score">0</strong></div>
+        <div>Tiempo restante: <strong id="timeLeft">0</strong> s</div>
+        <div><button id="pauseBtn" class="secondary">Pausar</button></div>
+      </div>
+    </section>
+  </div>
+
+<script type="module" src="js/juego.js"></script>
+</body>
+</html>

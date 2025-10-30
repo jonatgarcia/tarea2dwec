@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Bienvenida - Juego</title>
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/bienvenida.css">
+</head>
+<body>
+  <div class="container">
+    <section class="card">
+      <div class="topbar"><h1>BIENVENIDO AL JUEGO</h1><div class="small">Selecciona dificultad y pulsa JUGAR</div></div>
+  <div class="row small">Usuario: <strong id="userBadge"></strong> <button id="logoutBtn" class="secondary">Cerrar sesión</button></div>
+      <p class="instructions small">Instrucciones: haz clic en las casillas marcadas para sumar puntos. Pulsa P para pausar.</p>
+      <label for="nivel">Selecciona dificultad</label>
+      <select id="nivel">
+        <option value="principiante">Principiante</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+      </select>
+      <div class="center" style="margin-top:12px">
+        <button id="startGameBtn">JUGAR</button>
+      </div>
+    </section>
+  </div>
+<script type="module" src="js/bienvenida.js"></script>
+</body>
+</html>
